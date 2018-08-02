@@ -1,5 +1,5 @@
-Programming language: Kotlin
-Framework: Spring
-Templating engine: [Koreander](https://github.com/lukasjapan/koreander)
-ORM: Hibernate
-Database: H2 & Postgresql
+- Programming language: Kotlin
+- Framework: Spring
+- Templating engine: jade4j
+- ORM: Hibernate
+- Database: H2 & Postgresql
